@@ -1,0 +1,6 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm install --prefix elementum && npm run build --prefix elementum",
+  "outputDirectory": "elementum/dist",
+  "installCommand": "npm install --prefix elementum"
+}

@@ -1,0 +1,41 @@
+/* ---- SERVICE ROW ---- */
+.service-row {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 0;
+  border-top: 1px solid #B1B1B1;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+@media (min-width: 992px) {
+  .service-row {
+    display: grid;
+    grid-template-columns: minmax(200px, 280px) 1fr auto;
+    align-items: center;
+    padding: 0;
+    min-height: 120px;
+    gap: 40px;
+  }
+}
+.service-row:last-child { border-bottom: 1px solid #B1B1B1; }
+.service-row:hover { transform: translateX(6px); }
+.service-row:hover .svc-arrow { width: 100px; }
+
+.svc-arrow {
+  display: inline-block;
+  width: 81px;
+  height: 2px;
+  background: #000;
+  transition: width 0.3s ease;
+  position: relative;
+}
+.svc-arrow::after {
+  content: '';
+  position: absolute;
+  right: -1px; top: -4px;
+  width: 0; height: 0;
+  border-top: 5px solid transparent;
+  border-bottom: 5px solid transparent;
+  border-left: 8px solid #000;
+}
